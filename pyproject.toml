@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intentpulse"
+version = "0.1.0"
+description = "Sub-2ms zero-LLM bilingual (Indonesian + English) intent classification & workflow router using Model2Vec static embeddings and calibrated ONNX Runtime heads."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+authors = [
+    { name = "Naufal Andya Faiz", email = "andyadfaiz@gmail.com" },
+]
+dependencies = [
+    "model2vec>=0.3.0",
+    "numpy>=1.26.0",
+    "onnxruntime>=1.18.0",
+    "safetensors>=0.4.0",
+]
+
+[project.optional-dependencies]
+train = [
+    "torch>=2.2.0",
+    "onnx>=1.16.0",
+    "onnxscript>=0.1.0",
+    "scikit-learn>=1.4.0",
+]
+server = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.30.0",
+]
+dev = [
+    "pytest>=8.0",
+    "httpx>=0.27.0",
+]
+
+[project.scripts]
+intentpulse = "intentpulse.interfaces.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = [
+    "error",
+    "ignore:.*asyncio_default_fixture_loop_scope.*:Warning",
+]

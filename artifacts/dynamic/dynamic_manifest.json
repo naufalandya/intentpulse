@@ -1,0 +1,72 @@
+{
+  "model_name": "intentpulse-universal-check-intent-v4",
+  "version": "0.4.0",
+  "backbone_id": "minishlab/potion-multilingual-128M",
+  "embedding_dim": 256,
+  "logit_scale": 13.86,
+  "min_cosine_floor": 0.2121,
+  "sentiment_labels": [
+    "negative",
+    "neutral",
+    "positive"
+  ],
+  "sentiment_temperature": 1.07,
+  "training_corpus": {
+    "sources": [
+      "SetFit/amazon_massive_intent_id-ID (60 Indonesian intents)",
+      "SetFit/amazon_massive_intent_en-US (60 English intents)",
+      "PolyAI/banking77 (77 Banking CS intents)",
+      "clinc/clinc_oos plus (150 intents + real OOS)",
+      "bitext/Bitext-customer-support-llm-chatbot-training-dataset (27 CS intents)",
+      "SetFit/sst5 + IndoNLU SmSA (11,000 ID sentiment) + Indonesian SME WA workflows"
+    ],
+    "total_train_utterances": 71149,
+    "unique_intent_rules": 329,
+    "device_used": "cuda",
+    "encode_seconds": 2.67,
+    "total_train_seconds": 30.29
+  },
+  "metrics": {
+    "heldout_public_suites": {
+      "massive_id_test": {
+        "samples": 2974,
+        "classes": 59,
+        "top1_acc": 0.7986,
+        "macro_f1": 0.7525
+      },
+      "massive_en_test": {
+        "samples": 2974,
+        "classes": 59,
+        "top1_acc": 0.8053,
+        "macro_f1": 0.7574
+      },
+      "banking77_test": {
+        "samples": 3080,
+        "classes": 77,
+        "top1_acc": 0.8698,
+        "macro_f1": 0.8696
+      },
+      "clinc150_test": {
+        "samples": 4500,
+        "classes": 150,
+        "top1_acc": 0.8936,
+        "macro_f1": 0.8906
+      },
+      "bitext_cs_test": {
+        "samples": 4039,
+        "classes": 27,
+        "top1_acc": 0.995,
+        "macro_f1": 0.9951
+      }
+    },
+    "unseen_zero_shot_sme_workflows_acc": 0.875,
+    "sentiment_id_test_acc": 0.8667,
+    "sentiment_smsa_id_test_acc": 0.664,
+    "sentiment_en_sst5_test_acc": 0.5896,
+    "clinc_val_in_cos_p10": 0.3985,
+    "clinc_val_oos_cos_p80": 0.395,
+    "query_proj_kb": 260.5,
+    "rule_proj_kb": 260.5,
+    "sentiment_head_kb": 135.5
+  }
+}

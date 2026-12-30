@@ -1,0 +1,89 @@
+{"text": "Search the latest release notes for vLLM 0.8", "intent": "web_search"}
+{"text": "Where is the encryption key rotation schedule documented?", "intent": "doc_rag_lookup"}
+{"text": "Find the latest official benchmark scores for Llama 4 models", "intent": "web_search"}
+{"text": "Buatkan puisi romantis tentang hujan di sore hari", "intent": "out_of_scope"}
+{"text": "What is the gross margin if revenue is 840,000 and COGS is 525,000?", "intent": "math_calculation"}
+{"text": "Hitung ARR tahunan kalau MRR bulanan 420 juta", "intent": "math_calculation"}
+{"text": "Find recent updates on Indonesia Bank Central Digital Rupiah project", "intent": "web_search"}
+{"text": "Restart pod worker yang macet di namespace staging-ai", "intent": "workflow_action"}
+{"text": "Get total active subscriptions grouped by billing cycle", "intent": "sql_analytics"}
+{"text": "Check the onboarding checklist for new backend engineers", "intent": "doc_rag_lookup"}
+{"text": "Hitung harga satuan per kotak jika 24 kotak harganya 1.080.000", "intent": "math_calculation"}
+{"text": "Download itemized token usage billing CSV for December", "intent": "billing_invoice"}
+{"text": "Minta proforma invoice lengkap dengan rincian PPN untuk pengajuan PO", "intent": "billing_invoice"}
+{"text": "Cek harga saham BBCA dan TLKM hari ini di bursa", "intent": "web_search"}
+{"text": "Check the refund eligibility window in our terms of service", "intent": "doc_rag_lookup"}
+{"text": "Masukkan nama Rina ke jadwal piket on-call akhir pekan depan", "intent": "workflow_action"}
+{"text": "Query jumlah tiket selesai per tim support bulan ini", "intent": "sql_analytics"}
+{"text": "Look up today's air quality index AQI in South Jakarta", "intent": "web_search"}
+{"text": "Cek angka konversi dari keranjang ke pembayaran hari ini", "intent": "sql_analytics"}
+{"text": "Berapa total pendapatan bersih per kanal penjualan tahun ini?", "intent": "sql_analytics"}
+{"text": "Hey, thanks a lot for your help!", "intent": "chitchat"}
+{"text": "Kamu siapa dan bisa bantu pekerjaan apa saja?", "intent": "chitchat"}
+{"text": "Cek target RTO dan RPO pada dokumen Disaster Recovery Plan", "intent": "doc_rag_lookup"}
+{"text": "Rate limit terlalu ketat sampai request normal ikut kena 429", "intent": "tech_support"}
+{"text": "Cari harga API Anthropic Claude dan Gemini terbaru", "intent": "web_search"}
+{"text": "Ekspor tabel ini ke spreadsheet dan bagikan ke tim finance", "intent": "workflow_action"}
+{"text": "Get median time-to-first-response across support queues last week", "intent": "sql_analytics"}
+{"text": "Bagaimana cara melatih anak kucing supaya buang air di pasir?", "intent": "out_of_scope"}
+{"text": "Koneksi ke Redis kena ConnectionRefusedError di port 6379", "intent": "tech_support"}
+{"text": "What percentage increase is 145 from 112?", "intent": "math_calculation"}
+{"text": "Cari perbandingan harga cloud GPU H100 di AWS dan GCP terbaru", "intent": "web_search"}
+{"text": "Aplikasi web sangat lemot dan query halaman utama butuh 15 detik", "intent": "tech_support"}
+{"text": "Tagihan bulan ini kok melonjak drastis dibanding bulan sebelumnya?", "intent": "billing_invoice"}
+{"text": "Provision a read-only sandbox account for the new QA contractor", "intent": "workflow_action"}
+{"text": "Client gets HTTP 401 even though Bearer header is attached properly", "intent": "tech_support"}
+{"text": "Cari berita terbaru soal infrastruktur data center di Batam", "intent": "web_search"}
+{"text": "Find the disaster recovery RTO and RPO targets in the architecture doc", "intent": "doc_rag_lookup"}
+{"text": "Thank you so much, have a great weekend!", "intent": "chitchat"}
+{"text": "Thanks a bunch!", "intent": "chitchat"}
+{"text": "Kunci gitar lagu Peterpan Menghapus Jejakmu apa saja?", "intent": "out_of_scope"}
+{"text": "Berapa total transaksi berhasil bulan lalu per cabang?", "intent": "sql_analytics"}
+{"text": "How do I upgrade our subscription from Pro to Enterprise tier?", "intent": "billing_invoice"}
+{"text": "Cek dong transfer kita buat invoice kemarin udah masuk blm", "intent": "billing_invoice"}
+{"text": "Pull active seat utilization across all enterprise workspaces", "intent": "sql_analytics"}
+{"text": "Kirim email selamat datang beserta tautan portal ke klien baru", "intent": "workflow_action"}
+{"text": "Run a SQL breakdown of conversion rate by acquisition channel", "intent": "sql_analytics"}
+{"text": "Explain the expense reimbursement rules for international travel", "intent": "doc_rag_lookup"}
+{"text": "Cancel our monthly add-on seat subscription before next cycle", "intent": "billing_invoice"}
+{"text": "Hitung ROI kalau modal 80 juta dan hasil bersih 112 juta", "intent": "math_calculation"}
+{"text": "Who are you and what can you help me with?", "intent": "chitchat"}
+{"text": "Buatkan tiket Jira prioritas tinggi untuk bug timeout halaman checkout", "intent": "workflow_action"}
+{"text": "Koneksi gRPC ke service auth putus-putus terus", "intent": "tech_support"}
+{"text": "Pipeline CI gagal saat install dependensi di runner Ubuntu terbaru", "intent": "tech_support"}
+{"text": "Ada berapa detik dalam 3 hari 12 jam?", "intent": "math_calculation"}
+{"text": "Cari jadwal rilis terbaru Ubuntu LTS di web resmi", "intent": "web_search"}
+{"text": "Calculate throughput in requests per hour if each request takes 45 ms", "intent": "math_calculation"}
+{"text": "Show cohort retention matrix for users acquired in January", "intent": "sql_analytics"}
+{"text": "Cara bikin kopi V60 yang enak di rumah gmn?", "intent": "out_of_scope"}
+{"text": "Bagaimana alur persetujuan rilis produksi di dokumen change management?", "intent": "doc_rag_lookup"}
+{"text": "Divide 1,875,000 equally among 15 team members", "intent": "math_calculation"}
+{"text": "Hi! Just testing if you are online", "intent": "chitchat"}
+{"text": "Mau komplain tagihan yang tidak sesuai di rekening koran bulan ini", "intent": "billing_invoice"}
+{"text": "Apa ketentuan klaim reimburse perjalanan dinas luar kota?", "intent": "doc_rag_lookup"}
+{"text": "Harddisk server penuh di partisi /var/log sampai service mati", "intent": "tech_support"}
+{"text": "Confirm receipt of our bank transfer for invoice 2026-088", "intent": "billing_invoice"}
+{"text": "Look up the latest PostgreSQL 17 performance release notes", "intent": "web_search"}
+{"text": "Are you an AI assistant?", "intent": "chitchat"}
+{"text": "Roll back the canary deployment to revision 19", "intent": "workflow_action"}
+{"text": "Convert 3.5 hours into minutes and seconds", "intent": "math_calculation"}
+{"text": "Suggest three board games for a family game night", "intent": "out_of_scope"}
+{"text": "Revoke the leaked API token key_id=tok_8821 immediately", "intent": "workflow_action"}
+{"text": "Mobile app crashes immediately after scanning QR code on Android 15", "intent": "tech_support"}
+{"text": "Check payment status for wire transfer reference TRX-88412", "intent": "billing_invoice"}
+{"text": "Find official documentation updates for Kubernetes 1.32", "intent": "web_search"}
+{"text": "Tampilkan 5 cabang dengan tingkat pembatalan tertinggi minggu lalu", "intent": "sql_analytics"}
+{"text": "Rekomendasi hotel murah dekat pantai Kuta Bali", "intent": "out_of_scope"}
+{"text": "Karyawan tidak bisa login pakai SSO, muncul pesan error 403 Forbidden", "intent": "tech_support"}
+{"text": "Schedule an automated nightly database vacuum job at 02:00 WIB", "intent": "workflow_action"}
+{"text": "Kirim undangan rapat review roadmap Q1 ke semua tech lead", "intent": "workflow_action"}
+{"text": "What are the approval thresholds for capital expenditure?", "intent": "doc_rag_lookup"}
+{"text": "Yo, you there?", "intent": "chitchat"}
+{"text": "How do I train my golden retriever puppy to sit?", "intent": "out_of_scope"}
+{"text": "Write song lyrics about driving on the highway at midnight", "intent": "out_of_scope"}
+{"text": "Query average basket size per city from the sales table", "intent": "sql_analytics"}
+{"text": "Give me tips for growing tomatoes on an apartment balcony", "intent": "out_of_scope"}
+{"text": "API kita kena 502 bad gateway terus setelah deploy baru", "intent": "tech_support"}
+{"text": "All good now, thanks for checking!", "intent": "chitchat"}
+{"text": "gRPC client receives DEADLINE_EXCEEDED when calling model gateway", "intent": "tech_support"}
+{"text": "Update the status page banner to announce scheduled Sunday maintenance", "intent": "workflow_action"}

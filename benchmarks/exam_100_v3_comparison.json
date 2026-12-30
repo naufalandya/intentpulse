@@ -1,0 +1,133 @@
+{
+  "intentpulse_v2_baseline": {
+    "overall_accuracy": 89.0,
+    "overall_correct": "89/100",
+    "in_domain_accuracy": 89.4,
+    "in_domain_correct": "76/85",
+    "ood_other_recall": 86.7,
+    "ood_correct": "13/15",
+    "unseen_vertical_acc": 100.0,
+    "unseen_vertical_correct": "17/17",
+    "sentiment_accuracy": 60.0,
+    "sentiment_correct": "60/100",
+    "json_parse_errors": 0,
+    "total_time_ms": 20.3,
+    "p50_ms": 0.195,
+    "p95_ms": 0.267
+  },
+  "intentpulse_v3_upgraded": {
+    "overall_accuracy": 94.0,
+    "overall_correct": "94/100",
+    "in_domain_accuracy": 92.9,
+    "in_domain_correct": "79/85",
+    "ood_other_recall": 100.0,
+    "ood_correct": "15/15",
+    "unseen_vertical_acc": 100.0,
+    "unseen_vertical_correct": "17/17",
+    "sentiment_accuracy": 84.0,
+    "sentiment_correct": "84/100",
+    "total_time_ms": 21.1,
+    "p50_ms": 0.2,
+    "p95_ms": 0.284
+  },
+  "ollama_llama3.2_3b": {
+    "overall_accuracy": 89.0,
+    "overall_correct": "89/100",
+    "in_domain_accuracy": 95.3,
+    "in_domain_correct": "81/85",
+    "ood_other_recall": 53.3,
+    "ood_correct": "8/15",
+    "unseen_vertical_acc": 94.1,
+    "unseen_vertical_correct": "16/17",
+    "sentiment_accuracy": 78.0,
+    "sentiment_correct": "78/100",
+    "json_parse_errors": 0,
+    "total_time_ms": 38016.0,
+    "p50_ms": 382.15,
+    "p95_ms": 412.293
+  },
+  "ollama_qwen2.5_7b": {
+    "overall_accuracy": 100.0,
+    "overall_correct": "100/100",
+    "in_domain_accuracy": 100.0,
+    "in_domain_correct": "85/85",
+    "ood_other_recall": 100.0,
+    "ood_correct": "15/15",
+    "unseen_vertical_acc": 100.0,
+    "unseen_vertical_correct": "17/17",
+    "sentiment_accuracy": 91.0,
+    "sentiment_correct": "91/100",
+    "json_parse_errors": 0,
+    "total_time_ms": 125899.6,
+    "p50_ms": 1258.61,
+    "p95_ms": 1445.047
+  },
+  "hybrid_v3_plus_qwen7b": {
+    "overall_correct": "100/100",
+    "llm_calls_avoided_pct": 66,
+    "escalated_to_llm": "34/100",
+    "p50_ms": 0.22
+  },
+  "v3_errors": [
+    [
+      11,
+      "restaurant",
+      "komplain",
+      "cek_pesanan",
+      "cek_pesanan",
+      0.331,
+      0.7,
+      "Saya pesan 3 porsi bakmi tapi yang datang cuma 2, kecew"
+    ],
+    [
+      27,
+      "ecommerce",
+      "stok_ukuran",
+      "other",
+      "stok_ukuran",
+      0.195,
+      0.284,
+      "Does this waterproof backpack fit a 16-inch MacBook Pro"
+    ],
+    [
+      47,
+      "clinic_pharmacy",
+      "konsultasi_obat",
+      "other",
+      "konsultasi_obat",
+      0.159,
+      0.16,
+      "What is the recommended dosage of cetirizine for a 10-y"
+    ],
+    [
+      55,
+      "clinic_pharmacy",
+      "bpjs_biaya",
+      "konsultasi_obat",
+      "konsultasi_obat",
+      0.333,
+      0.756,
+      "How much does a pediatric consultation and flu vaccine "
+    ],
+    [
+      69,
+      "saas_helpdesk",
+      "cara_pakai",
+      "other",
+      "cara_pakai",
+      0.148,
+      0.234,
+      "Gimana cara verifikasi signature HMAC webhook di Node.j"
+    ],
+    [
+      77,
+      "saas_helpdesk",
+      "billing_invoice",
+      "other",
+      "billing_invoice",
+      0.175,
+      0.149,
+      "Mantap tim supportnya gercep banget! Btw cara ganti met"
+    ]
+  ]
+}

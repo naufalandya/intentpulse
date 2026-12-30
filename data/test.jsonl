@@ -1,0 +1,93 @@
+{"text": "Users cannot sign in via Okta SSO—getting HTTP 403 Forbidden", "intent": "tech_support"}
+{"text": "Sampai ketemu besok ya!", "intent": "chitchat"}
+{"text": "Summarize the internal whistleblower protection policy", "intent": "doc_rag_lookup"}
+{"text": "Cari data inflasi terbaru dari BPS bulan lalu", "intent": "web_search"}
+{"text": "Cool, got it, thanks!", "intent": "chitchat"}
+{"text": "Berapa akar kuadrat dari 14400 ditambah 25 pangkat 2?", "intent": "math_calculation"}
+{"text": "Our payment failed due to expired card—how do I retry billing?", "intent": "billing_invoice"}
+{"text": "Find recent benchmarks for Model2Vec static embeddings", "intent": "web_search"}
+{"text": "Berapa rata-rata lama pengiriman paket per kurir bulan ini?", "intent": "sql_analytics"}
+{"text": "Build Docker gagal karena checksum paket apt tidak cocok", "intent": "tech_support"}
+{"text": "Rekomendasi tempat nongkrong dan ngopi enak di daerah Blok M", "intent": "out_of_scope"}
+{"text": "Bagaimana aturan rotasi kunci enkripsi di dokumen standar keamanan?", "intent": "doc_rag_lookup"}
+{"text": "Mantap, sudah berhasil, makasih banyak!", "intent": "chitchat"}
+{"text": "Catch you later!", "intent": "chitchat"}
+{"text": "Oke makasih ya bantuannya hari ini", "intent": "chitchat"}
+{"text": "Penggunaan RAM server naik terus dan akhirnya OOM tiap malam", "intent": "tech_support"}
+{"text": "Tutup tiket duplikat #4401 dan #4402 dengan catatan penyelesaian", "intent": "workflow_action"}
+{"text": "Berapa kurs dolar USD ke rupiah hari ini?", "intent": "web_search"}
+{"text": "Tidak ada pertanyaan lagi, terima kasih", "intent": "chitchat"}
+{"text": "Convert 250 kilometers to miles", "intent": "math_calculation"}
+{"text": "Why did our monthly bill jump from $400 to $920?", "intent": "billing_invoice"}
+{"text": "No more questions, have a nice day", "intent": "chitchat"}
+{"text": "Compare weekday versus weekend transaction volume", "intent": "sql_analytics"}
+{"text": "What does the procurement SOP say about three-vendor bidding?", "intent": "doc_rag_lookup"}
+{"text": "Ambil data transaksi gagal per bank penerbit hari ini", "intent": "sql_analytics"}
+{"text": "Create a high-priority Jira ticket for the checkout timeout bug", "intent": "workflow_action"}
+{"text": "Escalate support case #7732 to Tier-2 security engineering", "intent": "workflow_action"}
+{"text": "Pull error rate percentage grouped by microservice from telemetry DB", "intent": "sql_analytics"}
+{"text": "Send a proforma invoice with Indonesian VAT breakdown for PO approval", "intent": "billing_invoice"}
+{"text": "Memory usage grows continuously and never drops after batch jobs finish", "intent": "tech_support"}
+{"text": "Rate limiter is rejecting legitimate requests with HTTP 429 too early", "intent": "tech_support"}
+{"text": "Archive inactive Slack channels older than 6 months", "intent": "workflow_action"}
+{"text": "What is the sum of 149.99, 289.50, and 60.51?", "intent": "math_calculation"}
+{"text": "Apa batas persetujuan pembelian barang di SOP pengadaan?", "intent": "doc_rag_lookup"}
+{"text": "Generate and email the weekly executive KPI digest to leadership", "intent": "workflow_action"}
+{"text": "What is 17 multiplied by 24 plus 85?", "intent": "math_calculation"}
+{"text": "Buatkan akun sandbox read-only untuk anggota tim QA baru", "intent": "workflow_action"}
+{"text": "Cek skor pertandingan timnas Indonesia semalam", "intent": "web_search"}
+{"text": "Gimana sih aturan cuti melahirkan di buku panduan HR?", "intent": "doc_rag_lookup"}
+{"text": "Recommend a fantasy novel series similar to Lord of the Rings", "intent": "out_of_scope"}
+{"text": "Kirim email konfirmasi jadwal pengiriman ke pihak vendor sekarang", "intent": "workflow_action"}
+{"text": "Selamat malam!", "intent": "chitchat"}
+{"text": "Find recent news about Indonesia PDP Law enforcement regulations", "intent": "web_search"}
+{"text": "Check remaining prepaid credit balance on our enterprise account", "intent": "billing_invoice"}
+{"text": "Cari akun yang pemakaian kuotanya sudah di atas 85 persen", "intent": "sql_analytics"}
+{"text": "Generate a temporary read-only token for the external security auditor", "intent": "workflow_action"}
+{"text": "Apa prosedur pengajuan garansi produk di buku manual resmi?", "intent": "doc_rag_lookup"}
+{"text": "Hey there, nice to meet you", "intent": "chitchat"}
+{"text": "List top 5 selling SKUs by gross margin in Q3", "intent": "sql_analytics"}
+{"text": "Tolong kirim rangkuman ini ke Slack #engineering-updates ya", "intent": "workflow_action"}
+{"text": "Cek kerentanan CVE terbaru untuk Nginx minggu ini", "intent": "web_search"}
+{"text": "Convert 98.6 degrees Fahrenheit to Celsius", "intent": "math_calculation"}
+{"text": "List top 10 slowest database queries by average execution time", "intent": "sql_analytics"}
+{"text": "Convert 450 USD to IDR at an exchange rate of 15,850", "intent": "math_calculation"}
+{"text": "Rekap jumlah transaksi batal berdasarkan alasan pembatalan", "intent": "sql_analytics"}
+{"text": "Why was our corporate credit card charged twice this month?", "intent": "billing_invoice"}
+{"text": "Tarik laporan retensi pengguna 7 hari dan 30 hari dari warehouse", "intent": "sql_analytics"}
+{"text": "Di kontrak vendor, klausul force majeure bunyinya gimana?", "intent": "doc_rag_lookup"}
+{"text": "How do I propagate monstera indoor houseplants from cuttings?", "intent": "out_of_scope"}
+{"text": "Konversi 180 kilometer ke mil", "intent": "math_calculation"}
+{"text": "Gmn cara download invoice sama faktur pajak bulan kemarin?", "intent": "billing_invoice"}
+{"text": "Pause our workspace subscription for 30 days", "intent": "billing_invoice"}
+{"text": "Jadwalkan proses sinkronisasi data otomatis setiap malam jam 2 pagi", "intent": "workflow_action"}
+{"text": "Grafana dashboard stopped receiving Prometheus metrics from worker nodes", "intent": "tech_support"}
+{"text": "Bisukan alert CPU staging selama 2 jam ke depan untuk keperluan load test", "intent": "workflow_action"}
+{"text": "Search the latest pricing for Google Gemini 2.5 Pro API", "intent": "web_search"}
+{"text": "Cari update terbaru vLLM sama SGLang di internet", "intent": "web_search"}
+{"text": "Webhook signature HMAC selalu mismatch pada payload UTF-8", "intent": "tech_support"}
+{"text": "Apa ibu kota negara Islandia?", "intent": "out_of_scope"}
+{"text": "Request an extension on invoice due date by 14 days", "intent": "billing_invoice"}
+{"text": "Cek total pemakaian GPU per departemen minggu ini dari tabel telemetry", "intent": "sql_analytics"}
+{"text": "Calculate GPU cost per million tokens at $2.50/hr and 1,200 tok/s", "intent": "math_calculation"}
+{"text": "Hitung tingkat churn pelanggan korporat tahun ini dari tabel langganan", "intent": "sql_analytics"}
+{"text": "Calculate ROI percentage if investment is 120M and return is 168M", "intent": "math_calculation"}
+{"text": "Cari panduan kepatuhan UU PDP di repositori kebijakan internal", "intent": "doc_rag_lookup"}
+{"text": "What are the lyrics to Bohemian Rhapsody?", "intent": "out_of_scope"}
+{"text": "Migrasi skema database macet karena deadlock di tabel transaksi", "intent": "tech_support"}
+{"text": "Brp total trx sukses hari ini di db prod?", "intent": "sql_analytics"}
+{"text": "Cek kurs Yen Jepang JPY ke Rupiah sekarang berapa?", "intent": "web_search"}
+{"text": "Cek jadwal hari libur nasional dan cuti bersama Indonesia tahun 2026", "intent": "web_search"}
+{"text": "Suggest a 5-day vacation itinerary for Bali beaches and cafes", "intent": "out_of_scope"}
+{"text": "Who painted the Starry Night masterpiece?", "intent": "out_of_scope"}
+{"text": "DNS resolution fails inside private VPC when calling internal endpoint", "intent": "tech_support"}
+{"text": "Worker Celery macet dan tidak memproses antrean tugas sejak pagi", "intent": "tech_support"}
+{"text": "Metrik Prometheus tidak masuk ke dashboard Grafana sejak jam 2 pagi", "intent": "tech_support"}
+{"text": "Cek rumus kompensasi SLA downtime di dokumen perjanjian layanan", "intent": "doc_rag_lookup"}
+{"text": "Aplikasi tidak bisa resolve DNS internal dari dalam container Docker", "intent": "tech_support"}
+{"text": "Kirim ringkasan insiden mingguan ke channel Slack #ops-alerts", "intent": "workflow_action"}
+{"text": "Cek posisi indeks IHSG hari ini di pasar saham", "intent": "web_search"}
+{"text": "Look up current gold price per gram in Indonesia today", "intent": "web_search"}
+{"text": "Berapa menit merebus telur setengah matang yang pas?", "intent": "out_of_scope"}
+{"text": "Jelaskan perbedaan rasa kopi Arabika dan Robusta", "intent": "out_of_scope"}
+{"text": "Kurangi 5 lisensi user yang sudah tidak aktif dari tagihan bulanan", "intent": "billing_invoice"}

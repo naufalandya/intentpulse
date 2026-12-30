@@ -1,0 +1,34 @@
+{
+  "model_name": "intentpulse-bilingual-router-v1",
+  "version": "0.1.0",
+  "backbone_id": "minishlab/potion-multilingual-128M",
+  "embedding_dim": 256,
+  "hidden_dim": 64,
+  "labels": [
+    "billing_invoice",
+    "chitchat",
+    "doc_rag_lookup",
+    "math_calculation",
+    "out_of_scope",
+    "sql_analytics",
+    "tech_support",
+    "web_search",
+    "workflow_action"
+  ],
+  "temperature": 0.625,
+  "abstain_confidence_threshold": 0.55,
+  "abstain_cosine_threshold": 0.1749,
+  "out_of_scope_label": "out_of_scope",
+  "metrics": {
+    "train_samples": 417,
+    "val_samples": 89,
+    "test_samples": 93,
+    "val_macro_f1": 0.9216,
+    "test_accuracy": 0.9247,
+    "test_macro_f1": 0.9229,
+    "test_ece_uncalibrated": 0.0845,
+    "test_ece_calibrated": 0.0584,
+    "train_seconds": 9.88,
+    "onnx_size_kb": 77.6
+  }
+}

@@ -1,0 +1,613 @@
+{
+  "pure_zero_shot_nli_mdeberta_int8_onnx": {
+    "model": "MoritzLaurer/mDeBERTa-v3-base-mnli-xnli",
+    "size_mb": 323.0,
+    "calibrated_ood_floor": 0.6536,
+    "overall_correct": "43/100",
+    "in_domain_correct": "34/85",
+    "ood_correct": "9/15",
+    "unseen_vertical_correct": "5/17",
+    "p50_ms": 121.76,
+    "p95_ms": 149.22,
+    "total_time_ms": 12267.3
+  },
+  "zero_llm_cascade_v4_plus_mdeberta_nli": {
+    "overall_correct": "84/100",
+    "in_domain_correct": "73/85",
+    "ood_correct": "11/15",
+    "unseen_vertical_correct": "15/17",
+    "stage1_fast_path_pct": 72,
+    "escalated_to_nli": "28/100",
+    "p50_ms": 0.697,
+    "p95_ms": 147.09,
+    "total_time_ms": 3591.0
+  },
+  "nli_errors": [
+    [
+      1,
+      "restaurant",
+      "reservasi",
+      "other",
+      0.607,
+      "Halo kak, mau pesan meja indoor untuk 8 orang hari Ming"
+    ],
+    [
+      3,
+      "restaurant",
+      "reservasi",
+      "other",
+      0.642,
+      "Tolong geser jadwal reservasi atas nama Raka dari jam 6"
+    ],
+    [
+      4,
+      "restaurant",
+      "menu_harga",
+      "cek_pesanan",
+      0.654,
+      "Ada paket grill buat berempat yang harganya di bawah 30"
+    ],
+    [
+      5,
+      "restaurant",
+      "menu_harga",
+      "other",
+      0.616,
+      "Menu andalan di sini apa aja dan minumannya ada matcha "
+    ],
+    [
+      6,
+      "restaurant",
+      "menu_harga",
+      "cek_pesanan",
+      0.656,
+      "Do you serve gluten-free pasta and how much is the seaf"
+    ],
+    [
+      7,
+      "restaurant",
+      "cek_pesanan",
+      "other",
+      0.596,
+      "Kak orderan GoFood nomor #4491 atas nama Sinta udah dia"
+    ],
+    [
+      8,
+      "restaurant",
+      "cek_pesanan",
+      "lokasi_jam",
+      0.751,
+      "Sudah 45 menit pesan takeaway, makanannya kira-kira uda"
+    ],
+    [
+      10,
+      "restaurant",
+      "komplain",
+      "other",
+      0.638,
+      "Parah banget nasi gorengnya asin banget dan ayamnya mas"
+    ],
+    [
+      11,
+      "restaurant",
+      "komplain",
+      "other",
+      0.573,
+      "Saya pesan 3 porsi bakmi tapi yang datang cuma 2, kecew"
+    ],
+    [
+      12,
+      "restaurant",
+      "komplain",
+      "other",
+      0.614,
+      "The waiter spilled soup on my jacket and took 40 minute"
+    ],
+    [
+      15,
+      "restaurant",
+      "lokasi_jam",
+      "other",
+      0.603,
+      "Where is your nearest outlet to Sudirman MRT station?"
+    ],
+    [
+      16,
+      "restaurant",
+      "reservasi",
+      "cek_pesanan",
+      0.717,
+      "Makasih banyak kak, reservasi meja kami kemarin lancar "
+    ],
+    [
+      20,
+      "restaurant",
+      "other",
+      "cek_pesanan",
+      0.684,
+      "Siapa sutradara film Oppenheimer yang menang Oscar kema"
+    ],
+    [
+      21,
+      "ecommerce",
+      "cek_resi",
+      "other",
+      0.59,
+      "Min, nomor resi JNE buat pesanan #ORD-7781 belum muncul"
+    ],
+    [
+      22,
+      "ecommerce",
+      "cek_resi",
+      "other",
+      0.565,
+      "Paket saya terakhir update di sortir Semarang 2 hari la"
+    ],
+    [
+      24,
+      "ecommerce",
+      "cek_resi",
+      "other",
+      0.542,
+      "Cepat banget paketnya sudah nyampe! Btw resi pesanan ke"
+    ],
+    [
+      26,
+      "ecommerce",
+      "stok_ukuran",
+      "retur_refund",
+      0.82,
+      "Untuk tinggi 168cm berat 65kg lebih pas ambil celana uk"
+    ],
+    [
+      27,
+      "ecommerce",
+      "stok_ukuran",
+      "retur_refund",
+      0.718,
+      "Does this waterproof backpack fit a 16-inch MacBook Pro"
+    ],
+    [
+      29,
+      "ecommerce",
+      "retur_refund",
+      "other",
+      0.612,
+      "Sepatu yang dikirim bolong di bagian solnya, saya mau r"
+    ],
+    [
+      39,
+      "ecommerce",
+      "other",
+      "pembayaran_ongkir",
+      0.695,
+      "Tolong buatkan jadwal latihan lari 5K untuk pemula sela"
+    ],
+    [
+      40,
+      "ecommerce",
+      "other",
+      "stok_ukuran",
+      0.695,
+      "Apa resep kue nastar keju yang lumer di mulut?"
+    ],
+    [
+      41,
+      "clinic_pharmacy",
+      "jadwal_dokter",
+      "other",
+      0.637,
+      "Dokter THT hari Sabtu praktik dari jam berapa dan bisa "
+    ],
+    [
+      42,
+      "clinic_pharmacy",
+      "jadwal_dokter",
+      "bpjs_biaya",
+      0.705,
+      "Tolong daftarkan pemeriksaan mata untuk ibu saya hari S"
+    ],
+    [
+      43,
+      "clinic_pharmacy",
+      "jadwal_dokter",
+      "other",
+      0.599,
+      "Can I reschedule my dental checkup with Dr. Hendra to n"
+    ],
+    [
+      45,
+      "clinic_pharmacy",
+      "konsultasi_obat",
+      "jadwal_dokter",
+      0.735,
+      "Apakah obat maag omeprazole aman diminum bersamaan deng"
+    ],
+    [
+      46,
+      "clinic_pharmacy",
+      "konsultasi_obat",
+      "bpjs_biaya",
+      0.679,
+      "Stok inhaler asma Ventolin di apotek klinik masih ada g"
+    ],
+    [
+      47,
+      "clinic_pharmacy",
+      "konsultasi_obat",
+      "jadwal_dokter",
+      0.718,
+      "What is the recommended dosage of cetirizine for a 10-y"
+    ],
+    [
+      48,
+      "clinic_pharmacy",
+      "konsultasi_obat",
+      "other",
+      0.641,
+      "Efek samping obat kolesterol simvastatin kalau diminum "
+    ],
+    [
+      49,
+      "clinic_pharmacy",
+      "gejala_darurat",
+      "other",
+      0.648,
+      "Tolong darurat! Ibu saya jatuh di kamar mandi, kepala b"
+    ],
+    [
+      50,
+      "clinic_pharmacy",
+      "gejala_darurat",
+      "other",
+      0.501,
+      "Napas suami saya tiba-tiba sesak berat dan dada kiri te"
+    ],
+    [
+      51,
+      "clinic_pharmacy",
+      "gejala_darurat",
+      "jadwal_dokter",
+      0.677,
+      "My toddler has a 40.5C fever and just started having se"
+    ],
+    [
+      52,
+      "clinic_pharmacy",
+      "gejala_darurat",
+      "other",
+      0.631,
+      "Pasien muntah darah banyak dan lemas tidak bisa berdiri"
+    ],
+    [
+      54,
+      "clinic_pharmacy",
+      "bpjs_biaya",
+      "other",
+      0.639,
+      "Klinik ini menerima klaim cashless asuransi AXA Mandiri"
+    ],
+    [
+      56,
+      "clinic_pharmacy",
+      "bpjs_biaya",
+      "other",
+      0.578,
+      "Kalau pakai BPJS faskes 1 rujukannya harus bawa fotokop"
+    ],
+    [
+      59,
+      "clinic_pharmacy",
+      "other",
+      "bpjs_biaya",
+      0.686,
+      "Cara install PostgreSQL di Ubuntu 24.04 pakai terminal "
+    ],
+    [
+      60,
+      "clinic_pharmacy",
+      "other",
+      "jadwal_dokter",
+      0.684,
+      "Rekomendasi tempat wisata alam yang sejuk di Malang don"
+    ],
+    [
+      61,
+      "saas_helpdesk",
+      "bug_error",
+      "human_agent",
+      0.674,
+      "Endpoint /v1/chat selalu balas 502 Bad Gateway sejak ja"
+    ],
+    [
+      62,
+      "saas_helpdesk",
+      "bug_error",
+      "other",
+      0.576,
+      "Tim kami gak bisa login lewat Google SSO, muncul error "
+    ],
+    [
+      64,
+      "saas_helpdesk",
+      "bug_error",
+      "other",
+      0.643,
+      "Dashboard analytics nge-freeze dan crash setiap kali pi"
+    ],
+    [
+      65,
+      "saas_helpdesk",
+      "billing_invoice",
+      "other",
+      0.568,
+      "Tolong kirim e-Faktur Pajak dan PDF invoice tagihan bul"
+    ],
+    [
+      68,
+      "saas_helpdesk",
+      "billing_invoice",
+      "cara_pakai",
+      0.7,
+      "Status pembayaran transfer virtual account untuk INV-20"
+    ],
+    [
+      70,
+      "saas_helpdesk",
+      "cara_pakai",
+      "human_agent",
+      0.715,
+      "Ada panduan langkah demi langkah untuk upload dokumen P"
+    ],
+    [
+      71,
+      "saas_helpdesk",
+      "cara_pakai",
+      "other",
+      0.621,
+      "Where can I find the OpenAPI spec and Python SDK quicks"
+    ],
+    [
+      75,
+      "saas_helpdesk",
+      "human_agent",
+      "other",
+      0.567,
+      "Please escalate this conversation to a real human suppo"
+    ],
+    [
+      80,
+      "saas_helpdesk",
+      "other",
+      "cara_pakai",
+      0.742,
+      "Kapan jadwal gerhana matahari total berikutnya di dunia"
+    ],
+    [
+      81,
+      "unseen_travel",
+      "cari_tiket",
+      "other",
+      0.635,
+      "Carikan tiket pesawat langsung Jakarta ke Bali buat tan"
+    ],
+    [
+      83,
+      "unseen_travel",
+      "cari_tiket",
+      "reschedule_refund",
+      0.688,
+      "I want to book two round-trip flight tickets from Jakar"
+    ],
+    [
+      84,
+      "unseen_travel",
+      "cari_tiket",
+      "other",
+      0.514,
+      "Ada penerbangan pagi ke Surabaya yang harganya di bawah"
+    ],
+    [
+      85,
+      "unseen_travel",
+      "reschedule_refund",
+      "other",
+      0.639,
+      "Penerbangan saya kode booking X7K9PL mau di-reschedule "
+    ],
+    [
+      88,
+      "unseen_travel",
+      "reschedule_refund",
+      "other",
+      0.616,
+      "Kecewa banget uang refund pembatalan tiket saya sudah 3"
+    ],
+    [
+      89,
+      "unseen_travel",
+      "bagasi_checkin",
+      "other",
+      0.607,
+      "Bagasi kabin maksimal berapa kg dan kalau tambah bagasi"
+    ],
+    [
+      90,
+      "unseen_travel",
+      "bagasi_checkin",
+      "other",
+      0.566,
+      "Gimana cara web check-in dan pilih kursi dekat jendela "
+    ],
+    [
+      91,
+      "unseen_travel",
+      "bagasi_checkin",
+      "reschedule_refund",
+      0.668,
+      "Can I bring a 20000mAh powerbank in cabin luggage and w"
+    ],
+    [
+      93,
+      "unseen_travel",
+      "rekomendasi_hotel",
+      "other",
+      0.574,
+      "Mau pesan kamar hotel bintang 4 dekat Malioboro untuk 2"
+    ],
+    [
+      95,
+      "unseen_travel",
+      "rekomendasi_hotel",
+      "other",
+      0.632,
+      "Looking for a family hotel room in Bandung with a heate"
+    ],
+    [
+      96,
+      "unseen_travel",
+      "rekomendasi_hotel",
+      "other",
+      0.586,
+      "Puas banget nginep di hotel kemarin kamarnya bersih! Bi"
+    ],
+    [
+      97,
+      "unseen_travel",
+      "bagasi_checkin",
+      "other",
+      0.641,
+      "Senang banget proses beli bagasi tambahan tadi gampang "
+    ]
+  ],
+  "cascade_errors": [
+    [
+      1,
+      "restaurant",
+      "reservasi",
+      "other",
+      0.607,
+      "Halo kak, mau pesan meja indoor untuk 8 orang hari Ming"
+    ],
+    [
+      6,
+      "restaurant",
+      "menu_harga",
+      "cek_pesanan",
+      0.656,
+      "Do you serve gluten-free pasta and how much is the seaf"
+    ],
+    [
+      7,
+      "restaurant",
+      "cek_pesanan",
+      "other",
+      0.596,
+      "Kak orderan GoFood nomor #4491 atas nama Sinta udah dia"
+    ],
+    [
+      10,
+      "restaurant",
+      "komplain",
+      "other",
+      0.638,
+      "Parah banget nasi gorengnya asin banget dan ayamnya mas"
+    ],
+    [
+      11,
+      "restaurant",
+      "komplain",
+      "other",
+      0.573,
+      "Saya pesan 3 porsi bakmi tapi yang datang cuma 2, kecew"
+    ],
+    [
+      12,
+      "restaurant",
+      "komplain",
+      "other",
+      0.614,
+      "The waiter spilled soup on my jacket and took 40 minute"
+    ],
+    [
+      16,
+      "restaurant",
+      "reservasi",
+      "cek_pesanan",
+      0.717,
+      "Makasih banyak kak, reservasi meja kami kemarin lancar "
+    ],
+    [
+      22,
+      "ecommerce",
+      "cek_resi",
+      "other",
+      0.565,
+      "Paket saya terakhir update di sortir Semarang 2 hari la"
+    ],
+    [
+      27,
+      "ecommerce",
+      "stok_ukuran",
+      "retur_refund",
+      0.718,
+      "Does this waterproof backpack fit a 16-inch MacBook Pro"
+    ],
+    [
+      39,
+      "ecommerce",
+      "other",
+      "pembayaran_ongkir",
+      0.695,
+      "Tolong buatkan jadwal latihan lari 5K untuk pemula sela"
+    ],
+    [
+      40,
+      "ecommerce",
+      "other",
+      "stok_ukuran",
+      0.695,
+      "Apa resep kue nastar keju yang lumer di mulut?"
+    ],
+    [
+      47,
+      "clinic_pharmacy",
+      "konsultasi_obat",
+      "jadwal_dokter",
+      0.718,
+      "What is the recommended dosage of cetirizine for a 10-y"
+    ],
+    [
+      59,
+      "clinic_pharmacy",
+      "other",
+      "bpjs_biaya",
+      0.686,
+      "Cara install PostgreSQL di Ubuntu 24.04 pakai terminal "
+    ],
+    [
+      60,
+      "clinic_pharmacy",
+      "other",
+      "jadwal_dokter",
+      0.684,
+      "Rekomendasi tempat wisata alam yang sejuk di Malang don"
+    ],
+    [
+      85,
+      "unseen_travel",
+      "reschedule_refund",
+      "other",
+      0.639,
+      "Penerbangan saya kode booking X7K9PL mau di-reschedule "
+    ],
+    [
+      90,
+      "unseen_travel",
+      "bagasi_checkin",
+      "other",
+      0.566,
+      "Gimana cara web check-in dan pilih kursi dekat jendela "
+    ]
+  ]
+}

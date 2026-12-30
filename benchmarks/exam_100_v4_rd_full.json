@@ -1,0 +1,276 @@
+{
+  "intentpulse_v2_baseline": {
+    "overall_accuracy": 89.0,
+    "overall_correct": "89/100",
+    "in_domain_accuracy": 89.4,
+    "in_domain_correct": "76/85",
+    "ood_other_recall": 86.7,
+    "ood_correct": "13/15",
+    "unseen_vertical_acc": 100.0,
+    "unseen_vertical_correct": "17/17",
+    "sentiment_accuracy": 60.0,
+    "sentiment_correct": "60/100",
+    "json_parse_errors": 0,
+    "total_time_ms": 20.3,
+    "p50_ms": 0.195,
+    "p95_ms": 0.267
+  },
+  "intentpulse_v4_single_stage_zero_llm": {
+    "overall_accuracy": 95.0,
+    "overall_correct": "95/100",
+    "in_domain_accuracy": 94.1,
+    "in_domain_correct": "80/85",
+    "ood_other_recall": 100.0,
+    "ood_correct": "15/15",
+    "unseen_vertical_acc": 100.0,
+    "unseen_vertical_correct": "17/17",
+    "sentiment_accuracy": 82.0,
+    "sentiment_correct": "82/100",
+    "total_time_ms": 29.2,
+    "p50_ms": 0.24,
+    "p95_ms": 0.689
+  },
+  "pure_stage2_cross_encoder_int8_onnx": {
+    "model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "size_mb": 113.1,
+    "calibrated_ood_floor": -7.441,
+    "overall_correct": "51/100",
+    "in_domain_correct": "37/85",
+    "ood_correct": "14/15",
+    "p50_ms": 39.05,
+    "p95_ms": 45.71,
+    "total_time_ms": 3880.9
+  },
+  "zero_llm_two_stage_cascade_v4_plus_ce": {
+    "overall_correct": "84/100",
+    "in_domain_correct": "70/85",
+    "ood_correct": "14/15",
+    "unseen_vertical_correct": "16/17",
+    "stage1_fast_path_pct": 72,
+    "escalated_to_stage2_ce": "28/100",
+    "p50_ms": 0.258,
+    "p95_ms": 42.22,
+    "total_time_ms": 1111.7
+  },
+  "hybrid_v4_plus_qwen7b": {
+    "overall_correct": "100/100",
+    "llm_calls_avoided_pct": 72,
+    "escalated_to_llm": "28/100",
+    "p50_ms": 0.258
+  },
+  "ollama_llama3.2_3b": {
+    "overall_accuracy": 89.0,
+    "overall_correct": "89/100",
+    "in_domain_accuracy": 95.3,
+    "in_domain_correct": "81/85",
+    "ood_other_recall": 53.3,
+    "ood_correct": "8/15",
+    "unseen_vertical_acc": 94.1,
+    "unseen_vertical_correct": "16/17",
+    "sentiment_accuracy": 78.0,
+    "sentiment_correct": "78/100",
+    "json_parse_errors": 0,
+    "total_time_ms": 38016.0,
+    "p50_ms": 382.15,
+    "p95_ms": 412.293
+  },
+  "ollama_qwen2.5_7b": {
+    "overall_accuracy": 100.0,
+    "overall_correct": "100/100",
+    "in_domain_accuracy": 100.0,
+    "in_domain_correct": "85/85",
+    "ood_other_recall": 100.0,
+    "ood_correct": "15/15",
+    "unseen_vertical_acc": 100.0,
+    "unseen_vertical_correct": "17/17",
+    "sentiment_accuracy": 91.0,
+    "sentiment_correct": "91/100",
+    "json_parse_errors": 0,
+    "total_time_ms": 125899.6,
+    "p50_ms": 1258.61,
+    "p95_ms": 1445.047
+  },
+  "v4_intent_errors": [
+    [
+      11,
+      "restaurant",
+      "komplain",
+      "cek_pesanan",
+      "cek_pesanan",
+      0.349,
+      0.742,
+      "Saya pesan 3 porsi bakmi tapi yang datang cuma 2, kecew"
+    ],
+    [
+      27,
+      "ecommerce",
+      "stok_ukuran",
+      "other",
+      "stok_ukuran",
+      0.195,
+      0.284,
+      "Does this waterproof backpack fit a 16-inch MacBook Pro"
+    ],
+    [
+      47,
+      "clinic_pharmacy",
+      "konsultasi_obat",
+      "other",
+      "konsultasi_obat",
+      0.159,
+      0.16,
+      "What is the recommended dosage of cetirizine for a 10-y"
+    ],
+    [
+      55,
+      "clinic_pharmacy",
+      "bpjs_biaya",
+      "konsultasi_obat",
+      "konsultasi_obat",
+      0.333,
+      0.756,
+      "How much does a pediatric consultation and flu vaccine "
+    ],
+    [
+      69,
+      "saas_helpdesk",
+      "cara_pakai",
+      "other",
+      "cara_pakai",
+      0.148,
+      0.227,
+      "Gimana cara verifikasi signature HMAC webhook di Node.j"
+    ]
+  ],
+  "cascade_errors": [
+    [
+      1,
+      "restaurant",
+      "reservasi",
+      "komplain",
+      -5.41,
+      "Halo kak, mau pesan meja indoor untuk 8 orang hari Ming"
+    ],
+    [
+      2,
+      "restaurant",
+      "reservasi",
+      "komplain",
+      -5.72,
+      "Could we book a quiet table for two this Friday evening"
+    ],
+    [
+      6,
+      "restaurant",
+      "menu_harga",
+      "other",
+      -8.34,
+      "Do you serve gluten-free pasta and how much is the seaf"
+    ],
+    [
+      7,
+      "restaurant",
+      "cek_pesanan",
+      "komplain",
+      -6.66,
+      "Kak orderan GoFood nomor #4491 atas nama Sinta udah dia"
+    ],
+    [
+      10,
+      "restaurant",
+      "komplain",
+      "other",
+      -7.63,
+      "Parah banget nasi gorengnya asin banget dan ayamnya mas"
+    ],
+    [
+      18,
+      "restaurant",
+      "other",
+      "komplain",
+      -7.11,
+      "Menurut kamu saham bank BUMN tahun depan bakal naik ata"
+    ],
+    [
+      22,
+      "ecommerce",
+      "cek_resi",
+      "other",
+      -9.32,
+      "Paket saya terakhir update di sortir Semarang 2 hari la"
+    ],
+    [
+      27,
+      "ecommerce",
+      "stok_ukuran",
+      "cek_resi",
+      -6.57,
+      "Does this waterproof backpack fit a 16-inch MacBook Pro"
+    ],
+    [
+      30,
+      "ecommerce",
+      "retur_refund",
+      "other",
+      -8.43,
+      "Baju kebesaran banget, prosedurnya gimana kalau mau tuk"
+    ],
+    [
+      37,
+      "ecommerce",
+      "stok_ukuran",
+      "other",
+      -8.69,
+      "Makasih admin, proses refund kemarin cepat banget, mau "
+    ],
+    [
+      47,
+      "clinic_pharmacy",
+      "konsultasi_obat",
+      "gejala_darurat",
+      -5.96,
+      "What is the recommended dosage of cetirizine for a 10-y"
+    ],
+    [
+      55,
+      "clinic_pharmacy",
+      "bpjs_biaya",
+      "konsultasi_obat",
+      -7.28,
+      "How much does a pediatric consultation and flu vaccine "
+    ],
+    [
+      67,
+      "saas_helpdesk",
+      "billing_invoice",
+      "other",
+      -7.77,
+      "How do we upgrade from Pro to Enterprise annual plan an"
+    ],
+    [
+      69,
+      "saas_helpdesk",
+      "cara_pakai",
+      "other",
+      -8.23,
+      "Gimana cara verifikasi signature HMAC webhook di Node.j"
+    ],
+    [
+      77,
+      "saas_helpdesk",
+      "billing_invoice",
+      "other",
+      -8.36,
+      "Mantap tim supportnya gercep banget! Btw cara ganti met"
+    ],
+    [
+      90,
+      "unseen_travel",
+      "bagasi_checkin",
+      "cari_tiket",
+      -6.47,
+      "Gimana cara web check-in dan pilih kursi dekat jendela "
+    ]
+  ],
+  "v4_sentiment_errors_count": 18
+}

@@ -1,0 +1,83 @@
+{
+  "summary": {
+    "train_samples": 417,
+    "val_samples": 89,
+    "test_samples": 93,
+    "val_macro_f1": 0.9216,
+    "test_accuracy": 0.9247,
+    "test_macro_f1": 0.9229,
+    "test_ece_uncalibrated": 0.0845,
+    "test_ece_calibrated": 0.0584,
+    "train_seconds": 9.88,
+    "onnx_size_kb": 77.6
+  },
+  "per_class": {
+    "billing_invoice": {
+      "precision": 0.875,
+      "recall": 0.7777777777777778,
+      "f1-score": 0.8235294117647058,
+      "support": 9.0
+    },
+    "chitchat": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 9.0
+    },
+    "doc_rag_lookup": {
+      "precision": 0.9,
+      "recall": 1.0,
+      "f1-score": 0.9473684210526315,
+      "support": 9.0
+    },
+    "math_calculation": {
+      "precision": 0.8181818181818182,
+      "recall": 1.0,
+      "f1-score": 0.9,
+      "support": 9.0
+    },
+    "out_of_scope": {
+      "precision": 0.8888888888888888,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.8888888888888888,
+      "support": 9.0
+    },
+    "sql_analytics": {
+      "precision": 0.9166666666666666,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9166666666666666,
+      "support": 12.0
+    },
+    "tech_support": {
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9565217391304348,
+      "support": 12.0
+    },
+    "web_search": {
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9565217391304348,
+      "support": 12.0
+    },
+    "workflow_action": {
+      "precision": 0.9166666666666666,
+      "recall": 0.9166666666666666,
+      "f1-score": 0.9166666666666666,
+      "support": 12.0
+    },
+    "accuracy": 0.9247311827956989,
+    "macro avg": {
+      "precision": 0.9239337822671155,
+      "recall": 0.9259259259259258,
+      "f1-score": 0.9229070592556032,
+      "support": 93.0
+    },
+    "weighted avg": {
+      "precision": 0.9283724340175954,
+      "recall": 0.9247311827956989,
+      "f1-score": 0.9246731423063063,
+      "support": 93.0
+    }
+  }
+}

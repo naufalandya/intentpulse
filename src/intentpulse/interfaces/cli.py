@@ -6,10 +6,12 @@ import sys
 from pathlib import Path
 
 from intentpulse.application.predictor import IntentRouter
-from intentpulse.application.trainer import DEFAULT_BACKBONE, IntentTrainer, TrainConfig
+from intentpulse.domain.rules import DEFAULT_BACKBONE
 
 
 def _cmd_train(args: argparse.Namespace) -> int:
+    from intentpulse.application.trainer import IntentTrainer, TrainConfig
+
     cfg = TrainConfig(
         backbone_id=args.backbone,
         hidden_dim=args.hidden_dim,

@@ -13,8 +13,9 @@ from model2vec import StaticModel
 from safetensors.numpy import save_file as save_safetensors
 from sklearn.metrics import accuracy_score, f1_score
 
-from intentpulse.application.trainer import DEFAULT_BACKBONE, ResidualIntentHead
+from intentpulse.application.trainer import ResidualIntentHead
 from intentpulse.domain.calibration import calibrated_softmax, fit_temperature, l2_normalize
+from intentpulse.domain.rules import DEFAULT_BACKBONE, format_intent_rule_text
 
 
 class ResidualProjectionTower(nn.Module):
@@ -34,18 +35,6 @@ class ResidualProjectionTower(nn.Module):
     def forward(self, x: torch.Tensor) -> torch.Tensor:
         delta = self.fc2(self.drop(self.act(self.norm(self.fc1(x)))))
         return F.normalize(x + 0.5 * delta, p=2, dim=-1)
-
-
-def format_intent_rule_text(defn: dict[str, Any]) -> str:
-    key = str(defn.get("key") or defn.get("id") or "").replace("_", " ").strip()
-    label = str(defn.get("label") or "").strip()
-    desc = str(defn.get("description") or "").strip()
-    parts = [p for p in (label, desc) if p]
-    if not parts:
-        return key
-    if key and key.lower() not in " ".join(parts).lower():
-        parts.insert(0, key)
-    return ": ".join(parts)
 
 
 class DynamicCheckIntentTrainer:

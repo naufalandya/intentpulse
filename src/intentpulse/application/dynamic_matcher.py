@@ -13,8 +13,8 @@ import numpy as np
 import onnxruntime as ort
 from model2vec import StaticModel
 
-from intentpulse.application.dynamic_trainer import format_intent_rule_text
 from intentpulse.domain.calibration import calibrated_softmax, l2_normalize
+from intentpulse.domain.rules import format_intent_rule_text
 
 _WORD_RE = re.compile(r"[a-z0-9]+")
 _CLAUSE_SPLIT_RE = re.compile(
